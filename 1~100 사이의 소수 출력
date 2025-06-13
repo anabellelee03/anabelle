@@ -1,0 +1,7 @@
+# 1~100 사이의 소수 출력
+for num in range(2, 101):           # 2부터 100까지 검사
+    for i in range(2, int(num ** 0.5) + 1):
+        if num % i == 0:            # 나누어떨어지면 소수가 아님
+            break
+    else:
+        print(num)
